@@ -1,0 +1,49 @@
+body {
+  font-family: sans-serif;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.auth-container, .dashboard {
+  background: white;
+  color: black;
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 400px;
+  border-radius: 8px;
+}
+
+input {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+}
+
+button {
+  background: #2575fc;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+.upload-area {
+  border: 2px dashed #ccc;
+  padding: 2rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  background: #f0f0f0;
+  color: #333;
+}
+
+.access-modal {
+  background: #fff;
+  color: #000;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
